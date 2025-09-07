@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-PlacementsApplication<placements>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.example.PlacementsApplication",
+            "projectName": "placements",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
